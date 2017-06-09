@@ -17,10 +17,10 @@ client.
 ## Upload from client
 
 In this example I'm using Cyberduck. (https://cyberduck.io/) for MacOS. Point your client to the FTP server hostname provided in the upload modal window (`usegalaxy.org` for Galaxy Main).
-![FTP client connection details](ftp_connect.png)
+![FTP client connection details](https://github.com/gwcbi/galaxy/blob/dev/wiki_images/ftp_connect.png)
 
 Below you can see my files copied to the destination on Galaxy's FTP server.
-![files uploaded to Galaxy FTP server](ftp_files.png)
+![files uploaded to Galaxy FTP server](https://github.com/gwcbi/galaxy/blob/dev/wiki_images/ftp_files.png)
 
 ## Import to Galaxy
 
@@ -28,13 +28,8 @@ Files uploaded to the FTP server won't automatically be imported to your history
 rather, you will be presented with a list of the contents of your FTP directory
 in the standard upload interface. Select the ones you want to import and hit Start.
 
-![FTP files on the Upload File tool form](ftp_select.png)
+![FTP files on the Upload File tool form](https://github.com/gwcbi/galaxy/blob/dev/wiki_images/ftp_select.png)
 
 <div class="alert alert-warning" role="alert">
 Files not imported within 3 days will be cleaned up from the FTP site.
 </div>
-
-## Configure for your Galaxy
-
-FTP upload can be configured in local installations of Galaxy, instructions to do
-so can be found at [admin/config/upload-via-ftp](/src/admin/config/upload-via-ftp/index.md).
