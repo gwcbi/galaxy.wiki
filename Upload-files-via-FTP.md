@@ -1,5 +1,5 @@
 <div class="alert alert-success" role="alert">
-The address of FTP server for CBI's Galaxy is `ftp://128.164.161.13`. Use the same email and password as for Galaxy.
+The address of FTP server for CBI's Galaxy is ftp://128.164.161.13. Use the same email and password as for Galaxy.
 </div>
 
 Uploading data directly from the browser can be unreliable and cumbersome.
