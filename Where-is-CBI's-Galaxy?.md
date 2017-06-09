@@ -1,4 +1,4 @@
-# How to use Galaxy?
+## How to use Galaxy?
 
 1. If you are connected to the GWireless, open a web browser, navigate to the Galaxy Box's IP address.  (currently at http://128.164.161.13/).
    
