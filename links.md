@@ -12,3 +12,6 @@ https://galaxyproject.org/admin/config/performance/production-server/
 
 ## Adding custom tools to Galaxy
 https://galaxyproject.org/admin/tools/add-tool-tutorial/
+
+## Install the FTP server
+https://galaxyproject.org/admin/config/upload-via-ftp/
