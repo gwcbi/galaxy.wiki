@@ -3,7 +3,6 @@ The address of FTP server for CBI's Galaxy is `ftp://128.164.161.13`. Use the sa
 </div>
 
 Uploading data directly from the browser can be unreliable and cumbersome.
-Because of this the [Main](/src/main/index.md) Galaxy allows you to upload data via FTP.
 FTP will allow you to monitor the upload status as well as resume interrupted transfers.
 Compression types .gz/.gzip, .bz/.bzip, .bz2/.bzip2, and single-file .zip are also supported.
 
