@@ -16,7 +16,7 @@ client.
 
 ## Upload from client
 
-In this example I'm using Cyberduck. (https://cyberduck.io/) for MacOS. Point your client to the FTP server hostname provided in the upload modal window (`usegalaxy.org` for Galaxy Main).
+In this example I'm using Cyberduck. (https://cyberduck.io/) for MacOS. Point your client to the FTP server hostname provided in the upload modal window (`http://128.164.161.13` for CBI's Galaxy).
 ![FTP client connection details](https://github.com/gwcbi/galaxy/blob/dev/wiki_images/ftp_connect.png)
 
 Below you can see my files copied to the destination on Galaxy's FTP server.
