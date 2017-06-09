@@ -1,16 +1,16 @@
 It is very much the same like you upload files from FTP. In here, I am still using Cyberduck as FTP clients.
 
 ## Connect to the CBI's Galaxy FTP server. 
-![FTP client connection details] (https://github.com/gwcbi/galaxy/blob/dev/wiki_images/ftp_connect.png)
+![FTP client connection details](https://github.com/gwcbi/galaxy/blob/dev/wiki_images/ftp_connect.png)
 
 ## Open a new Cyberduck browser. 
-![Open new Cyberduck browser] (https://github.com/gwcbi/galaxy/blob/dev/wiki_images/cyber_duck.png)
+![Open new Cyberduck browser](https://github.com/gwcbi/galaxy/blob/dev/wiki_images/cyber_duck.png)
 
 ## Connect to Colonial One in the new browser. 
-![Colonial One connection details] (https://github.com/gwcbi/galaxy/blob/dev/wiki_images/C1.png)
+![Colonial One connection details](https://github.com/gwcbi/galaxy/blob/dev/wiki_images/C1.png)
 
 ## Drag the file! 
-![Drag file] (https://github.com/gwcbi/galaxy/blob/dev/wiki_images/drag.png)
+![Drag file](https://github.com/gwcbi/galaxy/blob/dev/wiki_images/drag.png)
 
 ## Import to Galaxy
 
