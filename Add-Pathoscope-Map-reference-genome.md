@@ -3,8 +3,6 @@ scp mriganktiwari@login.colonialone.gwu.edu:/lustre/groups/cbi/shared/References
 
 There should be 6 indexed files and 1 .fasta file copied
 
-*********************************************
-
 * Add reference genome entry to the pathoscope reference database
 
 path:
